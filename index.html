@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIXT SOFT, SRL — Mobile Apps</title>
+<meta name="description" content="MIXT SOFT, SRL is a software company from the Republic of Moldova that builds mobile apps and games for Android and iOS.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f5bd8'/><text x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'>M</text></svg>">
+<style>
+:root{--ink:#0e1726;--muted:#5b6577;--line:#e4e8ef;--brand:#0f5bd8;--bg:#f6f8fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink)}
+.logo span{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--brand);color:#fff;font-size:17px}
+nav a{margin-left:24px;color:var(--muted);font-size:15px}
+.hero{padding:96px 0 80px;background:linear-gradient(180deg,#fff, var(--bg))}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12;letter-spacing:-.02em;max-width:760px}
+.hero p{margin-top:20px;font-size:19px;color:var(--muted);max-width:640px}
+.btn{display:inline-block;margin-top:32px;padding:13px 24px;border-radius:10px;background:var(--brand);color:#fff;font-weight:600}
+.btn:hover{text-decoration:none;opacity:.92}
+section{padding:72px 0}
+h2{font-size:28px;letter-spacing:-.01em;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.alt{background:var(--bg)}
+dl{display:grid;grid-template-columns:200px 1fr;gap:12px 24px;font-size:16px}
+dt{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){nav a{margin-left:14px}dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="/"><span>M</span>MIXT SOFT</a>
+<nav><a href="#about">About</a><a href="#contact">Contact</a><a href="privacy-policy.html">Privacy</a></nav>
+</div>
+</header>
+
+<div class="hero">
+<div class="wrap">
+<h1>We build mobile apps and games for Android and iOS.</h1>
+<p>MIXT SOFT, SRL is a software development company from the Republic of Moldova. We design, develop and publish our own mobile applications on Google Play and the App Store.</p>
+<a class="btn" href="#contact">Contact us</a>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap">
+<h2>What we do</h2>
+<div class="grid">
+<div class="card"><h3>Mobile apps</h3><p>Useful, lightweight utility and lifestyle apps for Android and iOS, built with modern native technologies.</p></div>
+<div class="card"><h3>Casual games</h3><p>Simple, family-friendly games designed for short sessions on phones and tablets.</p></div>
+<div class="card"><h3>Publishing &amp; support</h3><p>We publish and maintain our apps ourselves, with regular updates and direct support for our users.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="alt">
+<div class="wrap">
+<h2>Company details</h2>
+<dl>
+<dt>Legal name</dt><dd>MIXT SOFT, SRL</dd>
+<dt>Country</dt><dd>Republic of Moldova</dd>
+<dt>Registered address</dt><dd>s. Caracușenii Vechi, r-nul Briceni, MD-4718, Republic of Moldova</dd>
+<dt>Email</dt><dd><a href="mailto:contact@mixtsoft.com">contact@mixtsoft.com</a></dd>
+</dl>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div>© <span id="y">2026</span> MIXT SOFT, SRL. All rights reserved.</div>
+<div><a href="privacy-policy.html">Privacy Policy</a></div>
+</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
